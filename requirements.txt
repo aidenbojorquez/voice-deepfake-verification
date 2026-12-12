@@ -1,0 +1,9 @@
+﻿torch
+torchaudio
+numpy
+transformers==4.57.6
+tokenizers==0.22.1
+librosa
+soundfile
+speechbrain
+gradio>=5,<6
